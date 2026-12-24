@@ -17,9 +17,9 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/svelte": "^9.1.7",
-    "@shikijs/transformers": "^4.6.1",
+    "@shikijs/transformers": "^4.7.0",
     "@tailwindcss/forms": "^0.5.11",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "astro-custom-embeds": "^0.0.1",
     "astro-og-canvas": "^0.13.3",
     "canvaskit-wasm": "^0.42.0",
@@ -29,7 +29,7 @@
     "rehype-mathjax": "^7.1.0",
     "remark-math": "^6.0.0",
     "sharp": "^0.35.6",
-    "svelte": "^5.61.0",
+    "svelte": "^5.63.0",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
@@ -37,7 +37,7 @@
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "pagefind": "^1.6.0",
     "vite-plugin-pagefind": "^1.1.2"
   }
