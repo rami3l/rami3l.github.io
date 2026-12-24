@@ -23,12 +23,12 @@ const post = Astro.props;
 const { Content } = await render(post);
 
 const images = import.meta.glob<{ default: ImageMetadata }>(
-  "/src/assets/**/*.{jpeg,jpg,png,gif}"
+  "/src/assets/**/*.{jpeg,jpg,png,gif}",
 );
 const replacedHero = post.data.heroImage?.replace("../..", "/src");
 if (replacedHero && !images[replacedHero])
   throw new Error(
-    `"${post.data.heroImage}" does not exist in glob: "src/assets/**/*.{jpeg,jpg,png,gif}"`
+    `"${post.data.heroImage}" does not exist in glob: "src/assets/**/*.{jpeg,jpg,png,gif}"`,
   );
 ---
 
@@ -36,24 +36,22 @@ if (replacedHero && !images[replacedHero])
   <Header active="blog" />
 
   <main class="max-w-2xl lg:max-w-3xl mx-auto my-0 h-full p-4">
-    {
-      replacedHero && post.data.hideHero !== true && SHOW_IMAGES ? (
-        <Image
-          src={images[replacedHero]()}
-          alt=""
-          class="w-full h-80 object-cover rounded-xl shadow border border-base-400 dark:border-base-700"
-        />
-      ) : null
-    }
+    {replacedHero && post.data.hideHero !== true && SHOW_IMAGES ? (
+      <Image
+        src={images[replacedHero]()}
+        alt=""
+        class="w-full h-80 object-cover rounded-xl shadow border border-base-400 dark:border-base-700"
+      />
+    ) : null}
     <BlogPost>
-      <div
-        class="flex mt-8 gap-4 text-xs flex-col md:flex-row items-start md:items-center"
-      >
+      <div class="flex mt-8 gap-4 text-xs flex-col md:flex-row items-start md:items-center">
         <div class="shrink-0">
           <FormattedDate date={post.data.pubDate} />
         </div>
         <div class="flex gap-2 flex-wrap">
-          {post.data.tags?.map((tag: string) => <Tag {tag} />)}
+          {post.data.tags?.map((tag: string) => (
+            <Tag {tag} />
+          ))}
         </div>
       </div>
 
