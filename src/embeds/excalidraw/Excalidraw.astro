@@ -83,13 +83,11 @@ try {
 
 <figure class:list={["mx-auto max-w-full overflow-hidden my-8", className]}>
   <div class="excalidraw-svg" aria-label={alt} set:html={modifiedSvg} />
-  {
-    caption && (
-      <figcaption class="text-center mt-4 text-sm text-base-700 dark:text-base-300 italic">
-        {caption}
-      </figcaption>
-    )
-  }
+  {caption && (
+    <figcaption class="text-center mt-4 text-sm text-base-700 dark:text-base-300 italic">
+      {caption}
+    </figcaption>
+  )}
 </figure>
 
 <style>

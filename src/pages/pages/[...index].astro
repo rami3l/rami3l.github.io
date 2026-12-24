@@ -9,7 +9,7 @@ export async function getStaticPaths() {
     (_, index) => ({
       params: { index: (index + 1).toString() },
       props: { index: index + 1 },
-    })
+    }),
   );
 }
 
@@ -17,7 +17,7 @@ const { index } = Astro.props;
 
 const posts = (await getBlogPosts()).splice(
   POSTS_PER_PAGE * (index - 1),
-  POSTS_PER_PAGE
+  POSTS_PER_PAGE,
 );
 const total = Math.ceil((await getBlogPosts()).length / POSTS_PER_PAGE);
 ---

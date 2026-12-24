@@ -48,54 +48,46 @@ const domain = meta?.url ? new URL(meta.url).hostname.replace("www.", "") : "";
   ]}
   {...Astro.props}
 >
-  {
-    !showMedia ? null : meta?.video && meta.videoType ? (
-      <video
-        autoplay
-        loop
-        muted
-        preload="metadata"
-        width="1200"
-        height="630"
-        class="absolute inset-0 w-full h-full object-cover -z-10 rounded-xl"
-      >
-        <source src={meta.video} type={meta.videoType} />
-      </video>
-    ) : meta?.image ? (
-      <img
-        src={meta.image}
-        alt={meta.imageAlt || ""}
-        width="1200"
-        height="630"
-        class="absolute inset-0 w-full h-full object-cover -z-10 rounded-xl"
-      />
-    ) : null
-  }
+  {!showMedia ? null : meta?.video && meta.videoType ? (
+    <video
+      autoplay
+      loop
+      muted
+      preload="metadata"
+      width="1200"
+      height="630"
+      class="absolute inset-0 w-full h-full object-cover -z-10 rounded-xl"
+    >
+      <source src={meta.video} type={meta.videoType} />
+    </video>
+  ) : meta?.image ? (
+    <img
+      src={meta.image}
+      alt={meta.imageAlt || ""}
+      width="1200"
+      height="630"
+      class="absolute inset-0 w-full h-full object-cover -z-10 rounded-xl"
+    />
+  ) : null}
 
-  {
-    showGradient ? (
-      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-base-200/90 rounded-xl to-base-200/40 dark:from-base-950 dark:to-base-950/60" />
-    ) : null
-  }
+  {showGradient ? (
+    <div class="absolute inset-0 -z-10 bg-gradient-to-t from-base-200/90 rounded-xl to-base-200/40 dark:from-base-950 dark:to-base-950/60" />
+  ) : null}
 
-  {
-    showDomain ? (
-      <div class="text-xs dark:text-accent-500 text-accent-600 font-bold">
-        {domain ?? ""}
-      </div>
-    ) : null
-  }
+  {showDomain ? (
+    <div class="text-xs dark:text-accent-500 text-accent-600 font-bold">
+      {domain ?? ""}
+    </div>
+  ) : null}
   <div class="text-lg font-semibold text-base-950 dark:text-base-50">
     <a href={href ?? id} {...props} {target}>
       <span class="absolute inset-0"></span>
       <div class={showTitle ? "" : "sr-only"}>{meta?.title ?? href}</div>
     </a>
   </div>
-  {
-    showDescription ? (
-      <div class="text-xs dark:text-base-300 text-base-700 line-clamp-2">
-        {meta?.description ?? ""}
-      </div>
-    ) : null
-  }
+  {showDescription ? (
+    <div class="text-xs dark:text-base-300 text-base-700 line-clamp-2">
+      {meta?.description ?? ""}
+    </div>
+  ) : null}
 </article>
