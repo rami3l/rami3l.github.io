@@ -26,6 +26,7 @@
     "cheerio": "^1.2.0",
     "clsx": "^2.1.1",
     "lite-youtube-embed": "^0.4.0",
+    "rehype-autolink-headings": "^7.1.0",
     "rehype-mathjax": "^7.1.0",
     "remark-math": "^6.0.0",
     "sharp": "^0.35.6",
