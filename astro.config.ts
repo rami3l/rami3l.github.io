@@ -1,9 +1,10 @@
 // @ts-check
 import { defineConfig } from "astro/config";
-import { unified } from "@astrojs/markdown-remark";
+import { unified, rehypeHeadingIds } from "@astrojs/markdown-remark";
 import { resolve } from "path";
 import remarkMath from "remark-math";
 import rehypeMathjax from "rehype-mathjax";
+import rehypeAutolinkHeadings from "rehype-autolink-headings";
 
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
@@ -76,7 +77,25 @@ export default defineConfig({
 
     processor: unified({
       remarkPlugins: [remarkMath],
-      rehypePlugins: [rehypeMathjax],
+      rehypePlugins: [
+        rehypeHeadingIds,
+        rehypeMathjax,
+        [
+          rehypeAutolinkHeadings,
+          {
+            behavior: "append",
+            properties: {
+              className: ["heading-anchor"],
+              ariaLabel: "Link to this section",
+            },
+            content: {
+              type: "element",
+              tagName: "sup",
+              children: [{ type: "text", value: " ¶" }],
+            },
+          },
+        ],
+      ],
       remarkRehype: {
         footnoteBackContent: "⏎",
       },
