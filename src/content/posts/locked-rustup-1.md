@@ -1,7 +1,7 @@
 +++
 title = "Locked Rustup: Issue Statement"
 pubDate = "2025-01-20"
-description = "Trying to add a proper lock to your favorite toolchain manager."
+description = "Trying to add a proper lock to your favorite toolchain manager"
 
 tags = ["Rust", "rustup", "toolchain", "concurrency", "lock"]
 +++

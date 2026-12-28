@@ -1,7 +1,7 @@
 +++
 title = "Proving Termination in Lean 4, pt. 1"
 pubDate = "2023-09-30"
-description = "Convince the prover that your function will terminate."
+description = "Convince the prover that your function will terminate"
 
 tags = ["Lean", "prover"]
 +++

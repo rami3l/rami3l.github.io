@@ -1,7 +1,7 @@
 +++
 title = "Hello, World!"
 pubDate = "2023-08-02"
-description = "Same scratchpad, different day."
+description = "Same scratchpad, different day"
 
 tags = ["announcement"]
 +++
