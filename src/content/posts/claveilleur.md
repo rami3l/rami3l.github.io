@@ -1,7 +1,7 @@
 +++
 title = "The Making of Claveilleur"
 pubDate = "2023-08-03"
-description = "The extremely simple macOS input source switching daemon behind the scenes."
+description = "The extremely simple macOS input source switching daemon behind the scenes"
 
 tags = ["macOS", "Swift", "keyboard"]
 +++

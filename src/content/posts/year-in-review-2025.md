@@ -1,7 +1,7 @@
 +++
 title = "Year in Review: 2025"
 pubDate = "2025-12-31"
-description = "Grasping the last moment of silence that concludes a violent year."
+description = "Grasping the last moment of silence that concludes a violent year"
 
 tags = ["thoughts"]
 +++
