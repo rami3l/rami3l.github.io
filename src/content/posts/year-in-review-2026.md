@@ -7,11 +7,11 @@ tags = ["thoughts"]
 +++
 
 > [..] I hope we don’t become missionaries. Don’t feel as if you’re Bible
-> sales-men. The world has too many of those already. What you know about
+> salesmen. The world has too many of those already. What you know about
 > computing other people will learn. Don’t feel as if the key to successful
-> computing is only in your hands. What’s in your hands I think and hope is
-> intelligence: the ability to see the machine as more than when you were ﬁrst
-> led up to it that you can make it more.
+> computing is only in your hands. What’s in your hands, I think and hope, is
+> intelligence: the ability to see the machine as more than when you were first
+> led up to it, that you can make it more.
 >
 > – Alan J. Perlis
 
@@ -72,7 +72,8 @@ the form of code among the community that pursues the craft of it:
 > another model with which we struggle. The source of the exhilaration
 > associated with computer programming is the continual unfolding within the
 > mind and on the computer of mechanisms expressed as programs and the explosion
-> of perception they generate.
+> of perception they generate. If art interprets our dreams, the computer
+> executes them in the guise of programs!
 >
 > – Alan J. Perlis
 
