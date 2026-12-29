@@ -80,13 +80,20 @@ the form of code among the community that pursues the craft of it:
 I totally understand that [some](https://bun.com/blog/bun-in-rust) don't see
 things this way and believe that shipping something within constraints and
 marketing it well is the more important thing (and I have been observing their
-successes and failures in the past year). My question would be, in tomorrow's
-world, for those of us who have always been caring about the "boring and
-limiting" abstraction layer of variables and braces, is there still an option of
-not moving away from it?
+[successes] and [failures] in the past year). My question would be, in
+tomorrow's world, for those of us who have always been caring about the "boring
+and limiting" abstraction layer of variables and braces, is there still an
+option of not moving away from it?
+
+[successes]:
+  https://web.archive.org/web/20220824093845/https://twitter.com/oven_sh/status/1562248121656102914
+[failures]: https://news.ycombinator.com/item?id=48904245
 
 I don't yet have an answer to that question, but I hope we don't forget why we
 are here in the first place in the world of 2027; let's code on and bring back
-the fun of computing, and by doing so we may avoid
-[burnouts](https://jyn.dev/the-rust-project-has-a-burnout-problem) and keep the
-lights on.
+the fun of computing, and by doing so we may avoid [burnouts] and [keep the
+lights on].
+
+[burnouts]: https://jyn.dev/the-rust-project-has-a-burnout-problem
+[keep the lights on]:
+  https://blog.rust-lang.org/inside-rust/2026/01/12/what-is-maintenance-anyway#keeping-the-lights-on
