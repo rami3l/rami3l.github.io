@@ -25,7 +25,7 @@ However, all those paled in comparison of the world outside of this small bubble
 of mine moving on even faster every day. Dozens of chatrooms full of IT
 professionals are filled with new advancements in the industry, just like
 before, but yesterday's new JavaScript frameworks have been replaced by today's
-new LLMs, agents, and their jargon: OpenAI's quota resets, Antropic's risk
+new LLMs, agents, and their jargon: OpenAI's quota resets, Anthropic's risk
 control strategies, Google's periodic table, bike-riding pelicans, and of
 course, Millennium Prize Problems.
 
@@ -34,7 +34,7 @@ rewriting and debugging, maintenance updates following agent-discovered security
 vulnerabilities, automated farming of issues and PRs, to LLM-generated cold
 emails applying for GSoC, and now there are even opinions that Rust is moving
 too slow while suggesting that LLM would be the perfect solution to that. More
-than ever before, this looks like a world where one can be easily create (or
+More than ever before, this looks like a world where one can easily create (or
 hack into) anything if you have the willingness.
 
 LLMs and agents are now inevitable for anyone in IT, and we must somehow respond
