@@ -13,13 +13,13 @@
     "@astro-community/astro-embed-utils": "^0.2.0",
     "@astrojs/check": "^0.9.12",
     "@astrojs/markdown-remark": "^7.4.0",
-    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/mdx": "^8.2.1",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/svelte": "^9.1.7",
-    "@shikijs/transformers": "^4.7.0",
+    "@shikijs/transformers": "^4.8.2",
     "@tailwindcss/forms": "^0.5.11",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "astro-custom-embeds": "^0.0.1",
     "astro-og-canvas": "^0.13.3",
     "canvaskit-wasm": "^0.42.0",
@@ -38,7 +38,7 @@
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "pagefind": "^1.6.0",
     "vite-plugin-pagefind": "^1.1.2"
   }
