@@ -193,7 +193,7 @@
               {@render icon()}
             {:else}
               <svg
-                class=" h-5 w-5 text-base-400"
+                class="h-5 w-5 text-base-400"
                 viewBox="0 0 20 20"
                 fill="currentColor"
                 aria-hidden="true"
